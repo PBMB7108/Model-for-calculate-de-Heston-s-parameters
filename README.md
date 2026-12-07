@@ -1,0 +1,1 @@
+# Model-for-calculate-de-Heston-s-parameters
